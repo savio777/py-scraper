@@ -1,0 +1,3 @@
+google-play-scraper
+python-dotenv
+requests
